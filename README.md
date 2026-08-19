@@ -5,6 +5,7 @@ This repository contains my Week 2 practical work completed as part of the Netwo
 The practical focused on applying fundamental penetration testing and network security assessment techniques, particularly during the Footprinting and Network Scanning phases.
 
 Areas Covered
+
 The practical activities focused on the following areas:
 Footprinting & Reconnaissance
 Gathering publicly available information about the authorized target to understand its digital footprint.
@@ -30,6 +31,7 @@ cURL
 Zenmap / Nmap
 
 Purpose of the Repository
+
 This repository provides documentation of my practical activities, findings, evidence, risk analysis, and security recommendations developed during the Week 2 training.
 
 All activities were conducted for authorized educational and cybersecurity training purposes.
