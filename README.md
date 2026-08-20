@@ -1,5 +1,6 @@
 # networkwalks-B082-week2-Phase1-2
 NetworkWalks Week 2 Phase 1-2 cybersecurity practical covering footprinting and network scanning activities.
+<img width="599" height="363" alt="kali linux" src="https://github.com/user-attachments/assets/537853cd-a449-494c-816c-d6ad979618e3" />
 
 This repository contains my Week 2 practical work completed as part of the NetworkWalks Cybersecurity Training Programme.
 The practical focused on applying fundamental penetration testing and network security assessment techniques, particularly during the Footprinting and Network Scanning phases.
